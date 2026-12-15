@@ -1,9 +1,9 @@
 {
-  "startedAt": "2026-12-07T18:41:34.494Z",
+  "startedAt": "2026-12-15T00:49:35.370Z",
   "version": "1.0.0",
   "politiciansProcessed": 0,
   "errors": [
     "Tedford, Mark: CourtListener search failed for Tedford, Mark: HTTP 401"
   ],
-  "completedAt": "2026-12-07T18:43:19.746Z"
+  "completedAt": "2026-12-15T00:51:23.748Z"
 }
