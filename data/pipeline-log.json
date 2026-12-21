@@ -1,9 +1,11 @@
 {
-  "startedAt": "2026-12-15T00:49:35.370Z",
+  "startedAt": "2026-12-21T14:29:29.479Z",
   "version": "1.0.0",
   "politiciansProcessed": 0,
   "errors": [
+    "Slotkin, Elissa: CourtListener search failed for Slotkin, Elissa: HTTP 401",
+    "Brown, Sherrod: CourtListener search failed for Brown, Sherrod: HTTP 401",
     "Tedford, Mark: CourtListener search failed for Tedford, Mark: HTTP 401"
   ],
-  "completedAt": "2026-12-15T00:51:23.748Z"
+  "completedAt": "2026-12-21T14:35:53.402Z"
 }
