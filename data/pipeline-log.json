@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-21T14:29:29.479Z",
+  "startedAt": "2026-12-28T15:46:25.113Z",
   "version": "1.0.0",
   "politiciansProcessed": 0,
   "errors": [
@@ -7,5 +7,5 @@
     "Brown, Sherrod: CourtListener search failed for Brown, Sherrod: HTTP 401",
     "Tedford, Mark: CourtListener search failed for Tedford, Mark: HTTP 401"
   ],
-  "completedAt": "2026-12-21T14:35:53.402Z"
+  "completedAt": "2026-12-28T15:51:42.566Z"
 }
